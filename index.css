@@ -1,0 +1,504 @@
+@font-face {
+  font-family: Poppins;
+  src: url(./fonts/Poppins-light.ttf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: Poppins;
+  src: url(./fonts/Poppins-Bold.ttf);
+  font-weight: 600;
+}
+@font-face {
+  font-family: Poppins;
+  src: url(./fonts/Nunito-Regular.ttf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: Nunito;
+  src: url(./fonts/Nunito-ExtraBold.ttf);
+  font-weight: 800;
+}
+@font-face {
+  font-family: Nunito;
+  src: url(./fonts/Nunito-Bold.ttf);
+  font-weight: 700;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* nav */
+.navbar {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #fff6f1;
+  img {
+    margin-right: 40px;
+  }
+
+  .navbar-nav {
+    display: flex;
+    gap: 40px;
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    color: #222443;
+    padding: 0px;
+  }
+
+  .btn {
+    background-color: #222443;
+    border: 0;
+  }
+}
+
+/* main section */
+main {
+  height: 30vh;
+  background-color: #ffd358;
+  .type {
+    padding-top: 2.5rem;
+    gap: 1rem;
+    p {
+      font-family: Poppins;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      line-height: 24px;
+      text-align: center;
+      color: grey;
+    }
+    span {
+      font-family: Poppins;
+      font-weight: 600;
+      font-style: SemiBold;
+      font-size: 16px;
+      line-height: 24px;
+      text-align: center;
+      color: #222443;
+    }
+  }
+  h1 {
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 64px;
+    line-height: 80px;
+    color: #222443;
+    @media (max-width: 720px) {
+      font-size: 50px;
+    }
+  }
+}
+
+/* hero section */
+section {
+  background-color: white;
+  .left {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+
+    p {
+      font-family: Poppins;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 15px;
+      color: grey;
+    }
+    .card {
+      width: 100%;
+      border: none;
+
+      img {
+        width: 80px;
+        height: 80px;
+      }
+      h6 {
+        font-family: Nunito;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 20px;
+      }
+      p {
+        font-family: Poppins;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 16px;
+      }
+      a .btn {
+        padding-top: 38px;
+      }
+    }
+  }
+  .right {
+    width: 22rem;
+    height: 22rem;
+
+    margin-left: 15rem;
+    background-image: url(./images/2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: none;
+    position: relative;
+    bottom: 100px;
+  }
+}
+
+/* -------image section  */
+.image-section {
+  width: 100%;
+}
+
+/* -----content section------ */
+article {
+  width: 100%;
+  height: 90vh;
+  .left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 30%;
+    button {
+      display: flex;
+      justify-content: center;
+      width: 100px;
+      font-family: Nunito;
+      font-weight: 800;
+      font-style: ExtraBold;
+      font-size: 24px;
+      line-height: 32px;
+    }
+
+    .ToddlerClass {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: start;
+      span {
+        width: 20px;
+        height: 20px;
+        border-radius: 100px;
+        color: #aed032;
+        margin-bottom: 20px;
+      }
+      p {
+        font-family: Nunito;
+        font-weight: 800;
+        font-style: ExtraBold;
+        font-size: 32px;
+        line-height: 42px;
+        color: #222443;
+        @media (max-width: 1020px) {
+          font-size: 25px;
+        }
+      }
+    }
+    .classes-name {
+      font-family: Nunito;
+      font-weight: 800;
+      font-style: ExtraBold;
+      font-size: 32px;
+      color: grey;
+      line-height: 42px;
+      padding-bottom: 1rem;
+      @media (max-width: 1020px) {
+        font-size: 20px;
+      }
+    }
+  }
+  .right-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 56%;
+    @media (max-width: 1020px) {
+      display: block;
+    }
+    p {
+      font-family: Poppins;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 20px;
+      line-height: 30px;
+      color: gray;
+    }
+    .pen {
+      width: 100%;
+      height: 30%;
+      gap: 4rem;
+
+      .leftpen {
+        width: 40%;
+        height: 100%;
+        @media (max-width: 1020px) {
+        }
+        p {
+          font-family: Nunito;
+          font-weight: 800;
+          font-style: ExtraBold;
+          font-size: 24px;
+          line-height: 32px;
+          color: #222443;
+          margin-left: 10px;
+          @media (max-width: 1020px) {
+            font-size: 15px;
+          }
+        }
+      }
+      .rightpen {
+        width: 50%;
+        height: 100%;
+        p {
+          font-family: Nunito;
+          font-weight: 800;
+          font-style: ExtraBold;
+          font-size: 24px;
+          line-height: 32px;
+          color: #222443;
+          margin-left: 10px;
+        }
+      }
+    }
+  }
+  .last-article {
+    width: 100%;
+    background-color: #fff6f1;
+    border-radius: 20px;
+    button {
+      width: 40%;
+      background-color: #ffd358;
+      font-family: Nunito;
+      font-weight: 800;
+      font-style: ExtraBold;
+      font-size: 24px;
+      color: #222443;
+      line-height: 32px;
+      border: 0;
+      margin: 40px;
+    }
+    .contentOfArticle {
+      align-items: center;
+      justify-content: center;
+      margin-left: 40px;
+      margin-bottom: 20px;
+      .second {
+        gap: 0.5rem;
+        p {
+          font-family: Poppins;
+          font-weight: 400;
+          font-style: Regular;
+          font-size: 20px;
+          color: #222443;
+          line-height: 30px;
+        }
+      }
+    }
+  }
+}
+
+/* ---parents section------- */
+aside {
+  width: 100%;
+  height: 80vh;
+  background-color: #d7f6ff;
+  margin-top: 12rem;
+  h2 {
+    font-family: Nunito;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 56px;
+    line-height: 68px;
+    text-align: center;
+    color: #222443;
+    margin-top: 40px;
+    @media (max-width: 1020px) {
+      font-size: 35px;
+    }
+  }
+  .card {
+    border: none;
+    border-radius: 20px;
+    @media (max-width: 1020px) {
+      display: block;
+    }
+    p {
+      font-family: Poppins;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 20px;
+      color: grey;
+      line-height: 30px;
+    }
+    .footer {
+      margin-left: 1rem;
+      margin-bottom: 1rem;
+      align-items: center;
+      gap: 5rem;
+      .parent-name {
+        h6 {
+          font-family: Nunito;
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 20px;
+          color: #222443;
+          line-height: 30px;
+        }
+        p {
+          font-family: Poppins;
+          font-weight: 400;
+          font-style: Regular;
+          font-size: 16px;
+          color: #222443;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+  .numbers {
+    width: 50%;
+    height: 7%;
+    margin-top: 40px;
+    gap: 15rem;
+    @media (max-width: 1020px) {
+      gap: 1rem;
+    }
+    .number-type {
+      gap: 4rem;
+      @media (max-width: 1020px) {
+        gap: 1rem;
+      }
+      p {
+        font-family: Nunito;
+        font-weight: 800;
+        font-style: ExtraBold;
+        font-size: 32px;
+        color: grey;
+        line-height: 42px;
+        text-align: center;
+      }
+      span {
+        font-family: Nunito;
+        font-weight: 800;
+        font-style: ExtraBold;
+        font-size: 32px;
+        color: #222443;
+        line-height: 42px;
+        text-align: center;
+      }
+    }
+  }
+}
+
+/* ---Related classes-------- */
+address {
+  height: 80vh;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  .relatedClasses {
+    margin-bottom: 2rem;
+    h2 {
+      font-family: Nunito;
+      font-weight: 800;
+      font-style: ExtraBold;
+      font-size: 56px;
+      color: #222443;
+      line-height: 68px;
+    }
+    a {
+      font-family: Poppins;
+      font-weight: 600;
+      font-style: SemiBold;
+      font-size: 16px;
+      line-height: 24px;
+      text-align: center;
+    }
+  }
+  .photoSection {
+    height: 60%;
+    justify-content: space-between;
+    .leftPhoto {
+      width: 49%;
+    }
+    .rightPhoto {
+      width: 49%;
+    }
+    .card {
+      width: 100%;
+      background-color: #fff6f1;
+      padding-left: 1rem;
+      border: none;
+    }
+    h5 {
+      font-family: Nunito;
+      font-weight: 800;
+      font-style: ExtraBold;
+      font-size: 32px;
+      color: #222443;
+      line-height: 42px;
+      margin-bottom: 2rem;
+    }
+    .time-age {
+      gap: 2rem;
+      margin-bottom: 2rem;
+      p {
+        font-family: Poppins;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 16px;
+        color: grey;
+        line-height: 24px;
+      }
+      span {
+        font-family: Poppins;
+        font-weight: 600;
+        font-style: SemiBold;
+        font-size: 16px;
+        color: #222443;
+        line-height: 24px;
+      }
+    }
+    a {
+      background-color: #f73b50;
+      border: none;
+      border-radius: 100px;
+      font-family: Poppins;
+      font-weight: 600;
+      font-style: SemiBold;
+      font-size: 16px;
+
+      line-height: 24px;
+
+      text-align: center;
+    }
+  }
+}
+
+
+
+/* --------form-------- */
+
+.last-section{
+  height: 50vh;
+  .lastleft{
+    width: 49%;
+    height: 100%;
+  }
+  .lastright{
+    form{
+    width: 49%;
+    height: 100%;
+    }
+  
+  }
+}
+
+
+
+/* -------footer------- */
